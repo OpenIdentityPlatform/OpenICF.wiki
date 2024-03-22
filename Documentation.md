@@ -1,2 +1,2 @@
-* [[Configuration Reference]] ([previous](https://cdn.rawgit.com/wiki/OpenIdentityPlatform/OpenICF/old/OpenICF-1.5-Config-Reference.pdf))
-* [[Developer Guide]] ([previous](https://cdn.rawgit.com/wiki/OpenIdentityPlatform/OpenICF/old/OpenICF-1.5-Dev-Guide.pdf))
+* [[Configuration Reference]] ([previous](https://github.com/OpenIdentityPlatform/OpenICF/wiki/old/OpenICF-1.5-Config-Reference.pdf))
+* [[Developer Guide]] ([previous](https://github.com/OpenIdentityPlatform/OpenICF/wiki/old/OpenICF-1.5-Dev-Guide.pdf))
