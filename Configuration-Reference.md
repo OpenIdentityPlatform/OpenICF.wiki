@@ -1,0 +1,1 @@
+OpenICF 1.5 Config Reference https://github.com/OpenIdentityPlatform/OpenICF/wiki/old/OpenICF-1.5-Config-Reference.pdf
