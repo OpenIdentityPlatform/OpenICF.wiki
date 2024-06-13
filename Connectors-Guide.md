@@ -1,10 +1,13 @@
+OpenICF 1.5 Config Reference 
+> https://github.com/OpenIdentityPlatform/OpenICF/wiki/old/OpenICF-1.5-Config-Reference.pdf
+
 OpenIDM-4.5 Connectors Guide
 > https://github.com/OpenIdentityPlatform/OpenIDM/wiki/old/OpenIDM-4.5-Connectors-Guide.pdf
 
-# Overview of the Connectors Supported With OpenIDM
+# Overview of the Connectors
 
 Warning
-> This guide is still a work in progress and does not yet list all the connectors that are supported with OpenIDM.
+> This guide is still a work in progress and does not yet list all the connectors that are supported.
 
 # OpenICF Connectors
 
@@ -32,7 +35,7 @@ The scripted SSH connector is an implementation of the Scripted Groovy Connector
 
 ### [[Scripted Kerberos Connector]]
 
-The Kerberos connector enables you to manage Kerberos user principals from OpenIDM. Users of the Kerberos connector are not expected to edit the bundled Groovy scripts. The bundled scripts use the kadmin utility to communicate with the Kerberos server.
+The Kerberos connector enables you to manage Kerberos user principals. Users of the Kerberos connector are not expected to edit the bundled Groovy scripts. The bundled scripts use the kadmin utility to communicate with the Kerberos server.
 
 ### [[Scripted SAP Connector]]
 

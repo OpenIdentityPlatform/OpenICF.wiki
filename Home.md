@@ -4,7 +4,7 @@
 * [OpenICF Bug tracking](https://github.com/OpenIdentityPlatform/OpenICF/issues)
 * [OpenICF Contributing](https://github.com/OpenIdentityPlatform/OpenICF/pulls)
 ### Documentation
-* [[Configuration Reference]] 
+* [[Connectors Guide]] 
 * [[Developer Guide]]
 ### How-To
 * [Build OpenICF from source](https://github.com/OpenIdentityPlatform/OpenICF/blob/master/README.md#how-to-build)
