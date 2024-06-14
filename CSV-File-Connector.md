@@ -4,6 +4,8 @@ The CSV file connector is useful when importing users, either for initial provis
 
 A sample CSV file connector configuration is provided in [samples/provisioners/provisioner.openicf-csv.json](https://github.com/OpenIdentityPlatform/OpenIDM/blob/master/openidm-zip/src/main/resources/samples/provisioners/provisioner.openicf-csv.json).
 
+OpenIDM provides a sample CSV File Connector configuration at [Getting Started](https://github.com/OpenIdentityPlatform/OpenIDM/wiki/Getting-Started)
+
 The following example shows an excerpt of the provisioner configuration. The **connectorHostRef** property is optional and must be provided only if the connector runs remotely.
 
 ```  json

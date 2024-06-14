@@ -1,7 +1,82 @@
 OpenICF provides a generic Groovy Connector Toolkit that enables you to run a Groovy script for any OpenICF operation, such as search, update, create, and others, on any external resource.
 
-The Groovy Connector Toolkit is not a complete connector in the traditional sense. Rather, it is a framework within which you must write your own Groovy scripts to address the requirements of
-your implementation. Specific scripts are provided within these samples, which demonstrate how the Groovy Connector Toolkit can be used. These scripts cannot be used as is in your deployment, but are a good starting point on which to base your customization.
+The Groovy Connector Toolkit is not a complete connector in the traditional sense. Rather, it is a framework within which you must write your own Groovy scripts to address the requirements of your implementation. Specific scripts are provided within these samples, which demonstrate how the Groovy Connector Toolkit can be used. These scripts cannot be used as is in your deployment, but are a good starting point on which to base your customization.
+
+Sample scripted connector implementations are provided in the Maven repository. The following sample implementations are provided:
+
+## Scripted SQL Connector
+
+The Scripted SQL Connector uses Groovy scripts to interact with a JDBC database.
+
+## Scripted REST Connector
+
+The Scripted REST Connector enables you to connect to any resource over HTTP/REST. The connector creates the HTTP/REST context (specifying the content type, authentication mode, encoding, and so on), and manages the connection.
+The connector relies on the Groovy scripting language and its RESTClient package. The Groovy scripts are responsible for sending requests and processing results.
+The following sample Groovy script creates a new user in OpenDJ, using OpenDJ's REST API:
+
+```groovy
+connection.put(
+    path: '/users/' + name,
+    headers: ['If-None-Match': '*'],
+    contentType: JSON,
+    requestContentType: JSON,
+    body: JsonOutput.toJson(
+        [_id : name,
+            name : [
+                familyName: "Doe",
+                givenName : "John"
+            ],
+            displayName: "John Doe"
+        ]
+) );
+```
+
+## Scripted CREST Connector
+
+The Scripted CREST sample is a generic implementation that takes a schema configuration file to define the attribute mapping from the OpenICF connector object to the CREST resource.
+
+In the sample, the schema configuration file has the same syntax as the OpenIDM provisioner configuration file (for example, [provisioner.openicf-scriptedcrest.json](https://github.com/OpenIdentityPlatform/OpenIDM/blob/master/openidm-zip/src/main/resources/samples/provisioners/provisioner.openicf-scriptedcrest.json)), which defines the mapping between OpenIDM and the OpenICF connector object. Most CRUD operations should work with the sample scripts, however the Scripted CREST sample is not intended to work "out of the box". It is expected that the scripts will be customized to address the requirements of your deployment. The sample scripts are a good starting point on which to base your customization.
+
+Depending on the implementation that you use, the Groovy Connector Toolkit has specific dependencies, as described in the following sections. If you use the connector that is bundled with OpenIDM, the required OSGi-ready dependencies are bundled and do not have to be downloaded. If you download the connector outside of OpenIDM, you must download the dependencies required for your connector implementation.
+
+# Installing the Groovy Connector Toolkit
+
+
+The Groovy Connector Toolkit is provided in the **openidm/connectors/groovy-connector-1.4.3.0.jar** file, for local use. If you are running the connector remotely, copy the connector jar file to the **openicf/bundles** directory on the Java connector server. Also, copy any dependencies (described in the previous section) to the lib directory on the remote connector server. Generate a connector configuration for your Groovy connector implementatio
+n.
+A sample connector configuration for a scripted SQL implementation is provided in [openidm/samples/sample3](https://github.com/OpenIdentityPlatform/OpenIDM/tree/master/openidm-zip/src/main/resources/samples/sample3). The following excerpt of the configuration shows the connector bundle details and the properties that are used to connect to the JDBC database:
+
+```json
+{
+    "name" : "scriptedsql",
+    "connectorRef" : {
+        "bundleName" : "org.openidentityplatform.openicf.connectors.groovy-connector",
+        "bundleVersion" : "[1.4.0.0,2)",
+        "connectorName" : "org.forgerock.openicf.connectors.scriptedsql.ScriptedSQLConnector"
+    },
+  ...
+  "configurationProperties" : {
+    "username" : "root",
+    "password" : "password",
+    "driverClassName" : "com.mysql.jdbc.Driver",
+    "url" : "jdbc:mysql://localhost:3306/hrdb",
+    "autoCommit" : true,
+    "reloadScriptOnExecution" : false,
+    "authenticateScriptFileName" : "AuthenticateScript.groovy",
+    "createScriptFileName" : "CreateScript.groovy",
+    "testScriptFileName" : "TestScript.groovy",
+    "searchScriptFileName" : "SearchScript.groovy",
+    "deleteScriptFileName" : "DeleteScript.groovy",
+    "updateScriptFileName" : "UpdateScript.groovy",
+    "syncScriptFileName" : "SyncScript.groovy",
+    "schemaScriptFileName" : "SchemaScript.groovy",
+    "scriptRoots" : [
+      "&{launcher.project.location}/tools"
+    ]
+  },
+ ...
+```
+The Groovy scripts required for the sample are located in the [openidm/samples/sample3/tools](https://github.com/OpenIdentityPlatform/OpenIDM/tree/master/openidm-zip/src/main/resources/samples/sample3/tools) directory and can be customized for your deployment.
 
 # OpenICF Interfaces Implemented by the Scripted Groovy Connector
 

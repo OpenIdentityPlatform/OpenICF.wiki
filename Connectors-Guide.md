@@ -18,6 +18,7 @@ The generic LDAP connector is based on JNDI, and can be used to connect to any L
 ## [[Database Table Connector]]
 
 The Database Table connector enables provisioning to a single table in a JDBC database.                                                                                                                                                                                                                        
+
 ## [[CSV File Connector]]
 
 The CSV file connector is useful when importing users, either for initial provisioning or for ongoing updates. When used continuously in production, a CSV file serves as a change log, often containing only user records that have changed.                                                                   
@@ -29,6 +30,9 @@ The XML File connector is really useful only in a demonstration context and shou
 ## [[Groovy Connector]]
 
 The scripted Groovy Connector toolkit enables you to run a Groovy script for any OpenICF operation, such as search, update, create, and others, on any external resource.                                                                                                                                      
+
+### [[Scripted Groovy Connector]]
+
 ### [[Scripted SSH Connector]]
 
 The scripted SSH connector is an implementation of the Scripted Groovy Connector Toolkit, and is based on Java Secure Channel (JSch) and the Java implementation of the Expect li

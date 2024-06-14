@@ -39,6 +39,7 @@ The following excerpt shows the settings for the connector configuration propert
     "jndiProperties" : null
 }
 ```
+The Database Table Connector enables provisioning to a single table in a JDBC database. Before you set up the Database Table Connector, your JDBC database must be up and running, and the required JDBC driver must be available in the **openidm/bundle** directory.
 
 The mandatory configurable properties are as follows:
 
