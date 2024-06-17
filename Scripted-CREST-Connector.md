@@ -78,7 +78,7 @@ Update
 | customConfiguration          | Custom Configuration script for Groovy ConfigSlurper           | String        | null    |           | No       |
 | customSensitiveConfiguration | Custom Sensitive Configuration script for Groovy ConfigSlurper | GuardedString | null    | Yes       | No       |
 | defaultAuthMethod            | Default authentication  method                                 | String        | BASIC   |           | No       |
-| proxyAddress                 | Proxy address                                                  | URI           | null    |           | Yes      |
+| proxyAddress                 | Proxy address                                                  | URI           | null    |           | No       |
 
 ## Basic Configuration Properties Properties
 

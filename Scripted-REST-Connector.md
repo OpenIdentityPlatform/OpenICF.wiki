@@ -89,13 +89,15 @@ Update
 
 ## Configuration Properties
 
-| Property                     | Description                                                    | Type          | Default | Encrypted | Required |
-|------------------------------|----------------------------------------------------------------|---------------|---------|-----------|----------|
-| serviceAddress               | CREST service address                                          | URI           | null    |           | Yes      |
-| customConfiguration          | Custom Configuration script for Groovy ConfigSlurper           | String        | null    |           | No       |
-| customSensitiveConfiguration | Custom Sensitive Configuration script for Groovy ConfigSlurper | GuardedString | null    | Yes       | No       |
-| defaultAuthMethod            | Default authentication  method                                 | String        | BASIC   |           | No       |
-| proxyAddress                 | Proxy address                                                  | URI           | null    |           | Yes      |
+| Property                     | Description                                                    | Type          | Default           | Encrypted | Required |
+|------------------------------|----------------------------------------------------------------|---------------|-------------------|-----------|----------|
+| serviceAddress               | CREST service address                                          | URI           | null              |           | Yes      |
+| customConfiguration          | Custom Configuration script for Groovy ConfigSlurper           | String        | null              |           | No       |
+| customSensitiveConfiguration | Custom Sensitive Configuration script for Groovy ConfigSlurper | GuardedString | null              | Yes       | No       |
+| defaultAuthMethod            | Default authentication  method                                 | String        | BASIC             |           | No       |
+| proxyAddress                 | Proxy address                                                  | URI           | null              |           | No       |
+| defaultRequestHeaders        |                                                   | String[]           | null              |           | No       |
+| defaultContentType           |                                                   | String           | application/json  |           | No       |
 
 ## Basic Configuration Properties Properties
 
