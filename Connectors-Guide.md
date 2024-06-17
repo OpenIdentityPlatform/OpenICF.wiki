@@ -36,7 +36,7 @@ The Scripted Groovy Connector does not support connector pooling.
 
 ### [[Scripted Poolable Groovy Connector]]
 
-The Scripted Poolable Groovy Connector supports connector pooling for improved performance and scalability. For information about configuring connector pooling, see the [[Connection Pooling Configuration]].
+The Scripted Poolable Groovy Connector supports connector pooling for improved performance and scalability. 
 
 ### [[Scripted SQL Connector]]
 
