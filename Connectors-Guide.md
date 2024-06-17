@@ -27,7 +27,7 @@ The Database Table connector enables provisioning to a single table in a JDBC da
 
 The generic LDAP connector is based on JNDI, and can be used to connect to any LDAPv3 compliant directory server, such as [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ), Active Directory, SunDS, Oracle Directory Server Enterprise Edition, IBM Security Directory Server, and OpenLDAP.
 
-## [[Groovy Connector]]
+## Groovy Connector
 
 The scripted Groovy Connector toolkit enables you to run a Groovy script for any OpenICF operation, such as search, update, create, and others, on any external resource.                                                                                                                                      
 ### [[Scripted Groovy Connector]]
