@@ -9,7 +9,7 @@ Warning
 
 # Overview of the Connectors
 
-# OpenICF Connectors
+# OpenICF Server Java Connectors
 
 ## [[CSV File Connector]]
 
@@ -59,7 +59,7 @@ The scripted SSH connector is an implementation of the Scripted Groovy Connector
 
 The Kerberos connector enables you to manage Kerberos user principals. Users of the Kerberos connector are not expected to edit the bundled Groovy scripts. The bundled scripts use the **kadmin** utility to communicate with the Kerberos server.
 
-# .Net Connectors
+# OpenICF Server .Net Connectors
 
 ## [[PowerShell Connector]]
 
@@ -68,6 +68,10 @@ The scripted PowerShell Connector toolkit allows you to create a connector custo
 ## [[Active Directory Connector]]  
 
 The Active Directory connector is a legacy connector, written in C# for the .NET platform.                          
+
+## [[Exchange Connector]]  
+
+The Exchange connector is a legacy connector, written in C# for the .NET platform.                          
 
 # OpenICF options
 
