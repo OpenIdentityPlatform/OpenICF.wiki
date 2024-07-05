@@ -59,9 +59,9 @@ The scripted SSH connector is an implementation of the Scripted Groovy Connector
 
 The Kerberos connector enables you to manage Kerberos user principals. Users of the Kerberos connector are not expected to edit the bundled Groovy scripts. The bundled scripts use the **kadmin** utility to communicate with the Kerberos server.
 
-# OpenICF Server .Net Connectors
+# [OpenICF Server .Net Connectors](https://github.com/OpenIdentityPlatform/OpenICF.Net/wiki)
 
-## [[PowerShell Connector]]
+## [PowerShell Connector](https://github.com/OpenIdentityPlatform/OpenICF.Net/wiki/PowerShell-Connector)
 
 The scripted PowerShell Connector toolkit allows you to create a connector customized to communicate with Microsoft systems such as Azure AD and Active Directory.
 
