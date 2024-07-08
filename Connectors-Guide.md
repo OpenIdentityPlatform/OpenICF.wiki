@@ -7,8 +7,6 @@ OpenIDM-4.5 Connectors Guide
 Warning
 > This guide is still a work in progress and does not yet list all the connectors that are supported.
 
-# Overview of the Connectors
-
 # OpenICF Server Java Connectors
 
 ## [[CSV File Connector]]
