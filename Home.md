@@ -1,6 +1,6 @@
  ### [README](https://github.com/OpenIdentityPlatform/OpenICF/blob/master/README.md)
 * [OpenICF License](https://github.com/OpenIdentityPlatform/OpenICF/blob/master/LICENSE.md)
-* [OpenICF Support](https://github.com/OpenIdentityPlatform/OpenICF/blob/master/README.md#support-and-mailing-list-information)
+* [OpenICF Support](https://github.com/OpenIdentityPlatform/OpenICF/blob/master/README.md#support)
 * [OpenICF Bug tracking](https://github.com/OpenIdentityPlatform/OpenICF/issues)
 * [OpenICF Contributing](https://github.com/OpenIdentityPlatform/OpenICF/pulls)
 ### Documentation
