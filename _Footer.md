@@ -11,3 +11,6 @@
 [![Code size in bytes](https://img.shields.io/github/languages/code-size/OpenIdentityPlatform/OpenICF.svg)](https://github.com/OpenIdentityPlatform/OpenICF)
 
 The Open Identity Connectors Framework and Toolkit (OpenICF) is built to help drive development of Connectors. Connectors provide a consistent generic layer between applications and target resources.
+
+
+[![Sponsors](https://opencollective.com/OpenIDM/sponsors.svg?width=891)](https://opencollective.com/OpenIDM)
